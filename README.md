@@ -1,1 +1,1 @@
-# Campus-Connect-AI-Powered-Campus-Community-Product
+# Campus-Connect-AI-Community-Product
